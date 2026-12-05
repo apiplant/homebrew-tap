@@ -5,25 +5,25 @@
 class FluidSpeechRs < Formula
   desc "Fluid Speech Mini speech-to-text CLI and dictation daemon (candle)"
   homepage "https://github.com/apiplant/fluid-speech-rs"
-  version "0.1.5"
+  version "0.1.6"
   license "Apache-2.0"
 
   # No bottles: the release archives *are* the binaries, so the formula only
   # unpacks what the tagged workflow already built for each platform.
   on_macos do
     on_arm do
-      url "https://github.com/apiplant/fluid-speech-rs/releases/download/v0.1.5/fluid-speech-rs-v0.1.5-aarch64-apple-darwin.tar.gz"
-      sha256 "8960481a0c4c2c96ee0d8495df7b4aed3c3c4a267531c9e7b27b90370245920f"
+      url "https://github.com/apiplant/fluid-speech-rs/releases/download/v0.1.6/fluid-speech-rs-v0.1.6-aarch64-apple-darwin.tar.gz"
+      sha256 "bd97e13dc272e4ac1802de85cd67317e93ee4797042f67ee1b5ff0fce8eab62d"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/apiplant/fluid-speech-rs/releases/download/v0.1.5/fluid-speech-rs-v0.1.5-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "673904a1f13c7c5e412f33c672342230a9fe09944cf1aa487a73b0adad1e2c69"
+      url "https://github.com/apiplant/fluid-speech-rs/releases/download/v0.1.6/fluid-speech-rs-v0.1.6-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "0094dab871ee61d506a129a62b8e7fd073c31877485283f93e7e43233ecaafe4"
     end
     on_arm do
-      url "https://github.com/apiplant/fluid-speech-rs/releases/download/v0.1.5/fluid-speech-rs-v0.1.5-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "025de3f7bfcb90e0d1b2d921441d48467a0bfc1bb307e76bbdf5777f270d7ebf"
+      url "https://github.com/apiplant/fluid-speech-rs/releases/download/v0.1.6/fluid-speech-rs-v0.1.6-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f5b5b99c70d3628017d77ca37d16e514963f01427dfc0a55f77d923a89187000"
     end
   end
 
