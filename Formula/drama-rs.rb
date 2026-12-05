@@ -5,7 +5,7 @@
 class DramaRs < Formula
   desc "Fish Audio Drama 3 text-to-speech on CUDA or Apple Silicon (MLX)"
   homepage "https://github.com/apiplant/drama-rs"
-  version "0.3.1"
+  version "0.3.2"
   license "Apache-2.0"
 
   # The release archives are the binaries; no source build or bottles.
@@ -14,15 +14,15 @@ class DramaRs < Formula
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      url "https://github.com/apiplant/drama-rs/releases/download/v0.3.1/drama-rs-v0.3.1-aarch64-apple-darwin.tar.gz"
-      sha256 "0b2e772bc52fbe2bee34cf083ba99bd11c9ddbc4d6dd56a270634569bdc057f8"
+      url "https://github.com/apiplant/drama-rs/releases/download/v0.3.2/drama-rs-v0.3.2-aarch64-apple-darwin.tar.gz"
+      sha256 "00f2328b06879f4d6e33eadde8bf6b22a41b191dabc12f8e47b1a9f29c33e069"
     end
   end
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      url "https://github.com/apiplant/drama-rs/releases/download/v0.3.1/drama-rs-v0.3.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "06eaf881881ecb6cc2420d2abfe154f46c057a3ce1296826393d41aab3edfba7"
+      url "https://github.com/apiplant/drama-rs/releases/download/v0.3.2/drama-rs-v0.3.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "43cb06e85f654997bd5b4818a15d5701534dfa3c6f00876d42dc2bf6ae30a945"
     end
   end
 
